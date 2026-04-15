@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm create:*)",
+      "Bash(npm --version)",
+      "Bash(npm exec:*)",
+      "Bash(npm install:*)",
+      "Bash(export PATH=\"/c/Users/kneze/AppData/Local/pnpm:$PATH\")",
+      "Bash(corepack enable:*)",
+      "Bash(npx pnpm:*)",
+      "Bash(npm create:*)",
+      "Bash(echo '{}')",
+      "Bash(npm init:*)",
+      "Bash(rm -f package.json)",
+      "Bash(npx --yes create-vite@latest autoelite-temp --template react-ts)",
+      "Bash(cp -r autoelite-temp/* autoelite-temp/.gitignore .)",
+      "Bash(rm -rf autoelite-temp)",
+      "Bash(rm -f eslint.config.js src/App.css src/index.css src/App.tsx src/assets/react.svg src/assets/vite.svg src/assets/hero.png)",
+      "Bash(mkdir -p src/components/ui src/components/layout src/components/cars src/components/forms src/components/home src/components/services src/pages src/data src/hooks src/stores src/lib src/types src/assets/images)",
+      "Bash(npx tsc:*)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
